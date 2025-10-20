@@ -5,9 +5,9 @@ class Employee {
 	private String name;
 	private double salary;
 	
-	public Employee(String n) {
-		name = n;
-		salary = 0;
+	public Employee(String name) {
+		this.name = name;
+		this.salary = 0;
 	}
 
 	public String toString() {
