@@ -9,7 +9,7 @@ public class NoGenericsIssue2 {
 		String s = (String)o;
 		System.out.println("String s="+s);
 		
-		long lo=15125;
-		Long loe=new Long(576657);
+//		long lo=15125;
+//		Long loe=new Long(576657);
 	}
 }

@@ -1,4 +1,4 @@
-package com.csen160.D_LinkedListTest;
+package com.csen160.D1_LinkedListTest;
 
 import java.util.Iterator;
 import java.util.LinkedList;

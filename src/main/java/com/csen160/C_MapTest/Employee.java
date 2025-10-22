@@ -10,6 +10,7 @@ class Employee {
 		this.salary = 0;
 	}
 
+    @Override
 	public String toString() {
 		return "[name=" + name + ", salary=" + salary + "]\n";
 	}

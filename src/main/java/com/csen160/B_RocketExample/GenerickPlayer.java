@@ -5,6 +5,8 @@ public class GenerickPlayer {
 	public String name;
 	public GenericRocket<Long> rightRocket;
 	public GenericRocket<Long> leftRocket;
+    public GenericRocket<Long> leftRocket2;
+    public GenericRocket leftRocket3;
 	
 	public static void main(String[] args) {
 		GenerickPlayer michael=new GenerickPlayer();
@@ -18,6 +20,8 @@ public class GenerickPlayer {
 		
 		Long val1=michael.leftRocket.getValue();
 		Long val2=michael.rightRocket.getValue();
+
+        GenericRocket leftRocket3=new GenericRocket(22222222222222L);
 		
 		System.out.println(val1.compareTo(val2) > 0 ? "Links" : "Right");
 	}
