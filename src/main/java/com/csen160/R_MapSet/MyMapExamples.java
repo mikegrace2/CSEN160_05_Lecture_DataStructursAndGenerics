@@ -1,6 +1,7 @@
 package com.csen160.R_MapSet;
 
 import java.util.HashMap;
+import java.io.IOException;
 import java.util.LinkedHashMap;
 import java.util.Map;
 import java.util.Random;
@@ -16,6 +17,28 @@ public class MyMapExamples {
 		//MyMapExamples.myHashMapExample();
 		//MyMapExamples.myTreeMapExample();
 		MyMapExamples.myLinkedHashMapExample();
+		MyMapExamples.myThrowThrowsExample();
+	}
+
+	// `throws` declares that this method may pass an IOException to its caller.
+	public static void checkMapKey(Map<Integer, String> map, Integer key) throws IOException {
+		if (!map.containsKey(key)) {
+			// `throw` creates and raises the exception.
+			throw new IOException("Map does not contain key: " + key);
+		}
+		System.out.println("Found key " + key + ": " + map.get(key));
+	}
+
+	public static void myThrowThrowsExample() {
+		Map<Integer, String> exampleMap = new HashMap<>();
+		exampleMap.put(1, "one");
+
+		try {
+			checkMapKey(exampleMap, 1);  // succeeds
+			checkMapKey(exampleMap, 2);  // throws IOException
+		} catch (IOException e) {
+			System.out.println("Caught exception: " + e.getMessage());
+		}
 	}
 	
 	public static void myHashMapExample() {
